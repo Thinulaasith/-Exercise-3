@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Appliance Energy Consumption Website</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo-link" aria-label="Go to home page">
+        <img src="assets/img/PowerIcon.png" alt="Power logo" class="logo">
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="televisions.html">Televisions</a></li>
+        <li><a href="about.html" class="active">About Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero card">
+      <h1>About Us</h1>
+      <p>
+        This page explains the data source, processing decisions, and important limitations behind the
+        television energy story presented on this website.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Data source</h2>
+      <p>
+        The data set contains information about televisions sold in the Australian market, including screen size,
+        screen technology, and labelled annual energy consumption values.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Data processing</h2>
+      <p>
+        KNIME was used to prepare and explore the data. The workflow included filtering relevant columns,
+        converting screen size values from centimetres to inches, creating categorical size groups (small,
+        medium, and large), using grouping and pivoting to compare technologies, and producing charts for
+        communication on the website.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Privacy</h2>
+      <p>
+        The data set does not contain personal information about individuals. It focuses on product-level
+        information, so privacy risks are minimal.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Accuracy and limitations</h2>
+      <p>
+        The analysis is based on the available data sample and may not represent every television model sold in
+        Australia. Some unusual sizes or categories may reflect niche products, data entry inconsistencies, or
+        classification issues. In addition, labelled annual energy values provide an estimate and may differ from
+        real household usage depending on brightness settings, viewing time, and user behaviour.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Ethics</h2>
+      <p>
+        The visualisations are intended to inform users rather than mislead them. The story focuses on helping
+        consumers understand broad patterns in the data while acknowledging uncertainty, limitations, and the fact
+        that other factors such as price, picture quality, and household needs also affect purchasing decisions.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="currentYear"></span> Thinula Asith Kanakka Hewage | Generative AI acknowledgement: Assisted with planning, structure and code drafting.</p>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
